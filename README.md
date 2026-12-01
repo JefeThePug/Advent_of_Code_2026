@@ -1,7 +1,7 @@
 # Advent_of_Code<br />
 Advent of Code Challenges 2026<br />
 <br />
-https://adventofcode.com/2025/<br />
+https://adventofcode.com/2026/<br />
 <br />
 My submissions for the Advent of Code challenges for 2026.<br />
 All submissions have been accepted as correct.<br />
@@ -10,8 +10,7 @@ I have sectioned each daily challenge into its own folder.<br />
 Included in each folder are:<br />
 - a Jupyter Notebook file (.ipynb) with parts 1 and 2 in different <br />
   cells, used for testing and calculating the result<br />
-- a python file (.py) for part 1 of the question<br />
-- a python file (.py) for part 2 of the question<br />
+- a python file (.py) for parts 1 and 2<br />
 - a text file (.txt) containing the sample input supplied by the website<br />
   to analyze and use in deriving the challenge's solution<br />
 * NOTE: Actual input is not shared at the request of the site.<br />
